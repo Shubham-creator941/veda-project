@@ -181,7 +181,7 @@ Core platform functionality remains operational even without external AI service
 # Project Structure
 
 ```text
-verda-core/
+veda-project/
 ├── public/
 │   ├── css/
 │   │   ├── variables.css

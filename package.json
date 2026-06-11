@@ -1,5 +1,5 @@
 {
-  "name": "verda-core",
+  "name": "veda-project",
   "version": "1.0.0",
   "description": "Carbon Footprint Awareness Platform",
   "main": "src/server.js",
