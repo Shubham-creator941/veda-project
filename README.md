@@ -447,3 +447,4 @@ Verda is optimized for instant deployment on cloud application runners like **Ra
 ---
 
 **Built for the Carbon Footprint Awareness Platform Challenge 🌱**
+# veda-project
